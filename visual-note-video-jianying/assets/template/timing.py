@@ -15,7 +15,7 @@ TAIL = 7.0          # 最后一句结束到片尾（含总结清单）
 PUNCT = set('，。、；：？！…—·「」『』（）()《》〈〉,.;:?!\'"“”‘’—-~·　 ')
 
 def clean(s):
-    return ''.join(ch for ch in str(s) if ch not in PUNCT)
+    return ''.join(ch for ch in str(s) if ch not in PUNCT and not ch.isspace())
 
 def load(p, default):
     return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else default

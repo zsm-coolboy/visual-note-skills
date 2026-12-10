@@ -31,7 +31,7 @@ if [ "$MODE" != "video" ]; then
     echo "配音：edge-tts（中文，需要联网）"
     "$PY" core/tts/tts_zh.py "$HERE/voice/lines.json" "$HERE/voice/out" ${VOICE:+--voice $VOICE}
   fi
-  if "$PY" -c "import fastwhisper" 2>/dev/null; then
+  if "$PY" -c "import faster_whisper" 2>/dev/null; then
     "$PY" core/tts/asr_check.py "$HERE/voice/lines.json" "$HERE/voice/out" --lang zh
   else
     echo "跳过 asr_check（未装 faster-whisper，逐字时间按字重估算）"

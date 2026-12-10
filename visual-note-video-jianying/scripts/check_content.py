@@ -26,7 +26,7 @@ def main(path):
     if not (6 <= len(B) <= 9):
         bad.append(f'块数 {len(B)}：应在 6–9 之间')
 
-    icons = []
+    icons, seen_here = [], []
     for i, b in enumerate(B, 1):
         t = b.get('type')
         if t == 'cover':

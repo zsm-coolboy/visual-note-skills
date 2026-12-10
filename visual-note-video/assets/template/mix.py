@@ -99,7 +99,7 @@ for c in CUE:
     elif c.get('name') == 'done':
         add(foley, lp(whoosh(1.4, 1.0), 2200) * 0.026, c['t'], 1.0, 0.0)
 
-# ---------------- 平衡：旁白高出拟音约 19 dB，没有音乐 ----------------
+# ---------------- 平衡：旁白高出拟音约 14 dB，没有音乐 ----------------
 spk = vmask > 0
 f_rms = rms(foley[spk].mean(1)) if spk.any() else rms(foley.mean(1))
 v_rms = rms(vo[spk]) if spk.any() else rms(vo)
