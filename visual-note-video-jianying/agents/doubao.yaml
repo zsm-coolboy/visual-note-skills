@@ -1,0 +1,7 @@
+interface:
+  display_name: "视觉笔记·剪映配音"
+  short_description: "剪映播客女1.2x配音，先分镜后出片"
+  default_prompt: "使用 $visual-note-video-jianying 把这篇文案用剪映播客女1.2倍速配音，先出分镜给我确认，再做竖屏视觉笔记视频"
+
+policy:
+  allow_implicit_invocation: true
