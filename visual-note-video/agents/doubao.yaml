@@ -1,0 +1,7 @@
+interface:
+  display_name: "视觉笔记长卷"
+  short_description: "把文案做成会写字的长纸竖屏视频"
+  default_prompt: "使用 $visual-note-video 把这篇文案做成分镜和竖屏视觉笔记视频"
+
+policy:
+  allow_implicit_invocation: true
