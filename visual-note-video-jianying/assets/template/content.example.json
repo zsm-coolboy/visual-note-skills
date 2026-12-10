@@ -1,0 +1,86 @@
+{
+ "dur": 62,
+ "title": "示例：AI 把成本打到了零",
+ "blocks": [
+  {
+   "type": "cover",
+   "line": "v01",
+   "kicker": "EP.01 · 成本",
+   "head": "AI 把一件事的\n成本\n打到了零",
+   "sub": "这一页笔记，只讲它到底改变了什么",
+   "icons": [
+    "sparkle",
+    "bulb",
+    "heart"
+   ],
+   "thumb": "assets/01.jpg"
+  },
+  {
+   "type": "photo",
+   "line": "v02",
+   "img": "assets/01.jpg",
+   "ratio": "3:4",
+   "label": "01",
+   "cap": "三年才做出来的东西，现在三天",
+   "note": "真实画面 · 来源见片尾 CREDITS",
+   "icon": "clock"
+  },
+  {
+   "type": "point",
+   "line": "v03",
+   "kicker": "01 · 成本",
+   "head": "生成成本",
+   "lines": [
+    "一次生成 ≈ 0.02 元",
+    "边际成本几乎为零"
+   ],
+   "icon": "coin"
+  },
+  {
+   "type": "stat",
+   "line": "v04",
+   "head": "同样的产出，成本变化",
+   "num": "1/100",
+   "unit": "不到原来的百分之一",
+   "note": "当复制一份东西几乎不花钱，稀缺的就不再是产能。",
+   "icon": "fire"
+  },
+  {
+   "type": "photo",
+   "line": "v05",
+   "img": "assets/02.jpg",
+   "ratio": "3:4",
+   "label": "02",
+   "cap": "真正的瓶颈，从产能挪到了判断",
+   "note": "谁决定做什么，比谁能做更重要",
+   "icon": "magnifier"
+  },
+  {
+   "type": "list",
+   "line": "v06",
+   "head": "所以，值钱的是这三样",
+   "items": [
+    "判断：知道什么值得做",
+    "品味：一眼看出好坏",
+    "分发：让对的人看见"
+   ],
+   "icon": "tag"
+  },
+  {
+   "type": "checklist",
+   "line": "v07",
+   "head": "一页记住",
+   "items": [
+    "成本归零的是「做」这一环",
+    "被放大的是判断与品味",
+    "先想清楚做什么，再动手"
+   ],
+   "foot": "VISUAL NOTE · END",
+   "icon": "checkmark",
+   "credits": [
+    "图片：LemoLab / SketchNote 官方示例（CC BY 4.0）",
+    "音乐：无 BGM（仅旁白）"
+   ]
+  }
+ ]
+}
